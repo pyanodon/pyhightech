@@ -35,6 +35,7 @@ ENTITY {
     minable = {mining_time = 0.1, result = "py-roboport-mk03"},
     max_health = 500,
     corpse = "big-remnants",
+	collision_mask = {layers={item=true, meltable=true, object=true, player=true, water_tile=true, is_object=true, is_lower_object=true}},
     collision_box = {{-3.3, -3.3}, {3.3, 3.3}},
     selection_box = {{-3.5, -3.5}, {3.5, 3.5}},
     resistances = {
