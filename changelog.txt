@@ -4,6 +4,7 @@ Date: ???
   Changes:
     - Made bots tall
     - Ignored productivity on crystallographic substrate in nucleosynthesis recipes
+    - Make mk3 roboports not collide with elevated rails. Resolves https://github.com/pyanodon/pybugreports/issues/1373
 ---------------------------------------------------------------------------------------------------
 Version: 3.1.5
 Date: 2026-10-06
