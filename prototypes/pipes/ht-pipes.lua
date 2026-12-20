@@ -510,4 +510,14 @@ ENTITY {
             flags = {"icon"}
         },
     },
+    circuit_connector = circuit_connector_definitions.create_vector(
+        universal_connector_template,
+        {
+            { variation = 31, main_offset = util.by_pixel(8.875, -14.25), shadow_offset = util.by_pixel(8.875, -14.25), show_shadow = true },
+            { variation = 22, main_offset = util.by_pixel(6.25, -2.375), shadow_offset = util.by_pixel(6.25, -2.375), show_shadow = true },
+            { variation = 28, main_offset = util.by_pixel(9.125, 2), shadow_offset = util.by_pixel(9.125, 2), show_shadow = true },
+            { variation = 18, main_offset = util.by_pixel(-6.125, -2.625), shadow_offset = util.by_pixel(-6.125, -2.625), show_shadow = true },
+        }
+    ),
+    circuit_wire_max_distance = 9,
 }
