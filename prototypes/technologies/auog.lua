@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "auog",
     icon = "__pyhightechgraphics__/graphics/technology/auog.png",
@@ -12,12 +12,12 @@ TECHNOLOGY {
             {"automation-science-pack", 1},
             {"logistic-science-pack",   1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }
 
 if not mods["pyalienlife"] then
-    TECHNOLOGY {
+    TECHNOLOGY{
         type = "technology",
         name = "auog-2",
         icon = "__pyhightechgraphics__/graphics/technology/auog.png",
@@ -32,7 +32,7 @@ if not mods["pyalienlife"] then
                 {"logistic-science-pack",   1},
                 {"chemical-science-pack",   1},
             },
-            time = 50
-        }
+            time = 50,
+        },
     }
 end

@@ -1,52 +1,52 @@
-data:extend {
+data:extend{
     {
         type = "item-group",
         name = "py-hightech",
         order = "v",
         icon = "__pyhightechgraphics__/graphics/technology/item-group.png",
-        icon_size = 64
+        icon_size = 64,
     },
     {
         type = "item-subgroup",
         name = "py-hightech-buildings",
         group = "py-hightech",
-        order = "ae"
+        order = "ae",
     },
     {
         type = "item-subgroup",
         name = "py-hightech-buildings-mk01",
         group = "py-hightech",
-        order = "a"
+        order = "a",
     },
     {
         type = "item-subgroup",
         name = "py-hightech-buildings-mk02",
         group = "py-hightech",
-        order = "ab"
+        order = "ab",
     },
     {
         type = "item-subgroup",
         name = "py-hightech-buildings-mk03",
         group = "py-hightech",
-        order = "ac"
+        order = "ac",
     },
     {
         type = "item-subgroup",
         name = "py-hightech-buildings-mk04",
         group = "py-hightech",
-        order = "ad"
+        order = "ad",
     },
     {
         type = "item-subgroup",
         name = "py-hightech-items",
         group = "py-hightech",
-        order = "d"
+        order = "d",
     },
     {
         type = "item-subgroup",
         name = "py-hightech-fluids",
         group = "py-hightech",
-        order = "c"
+        order = "c",
     },
     {
         -- i will use this category for pa recipes
@@ -54,85 +54,85 @@ data:extend {
         type = "item-subgroup",
         name = "py-hightech-recipes",
         group = "py-hightech",
-        order = "z"
+        order = "z",
     },
     {
         type = "item-subgroup",
         name = "py-hightech-gases",
         group = "py-hightech",
-        order = "e"
+        order = "e",
     },
     {
         type = "item-subgroup",
         name = "py-hightech-ores",
         group = "py-hightech",
-        order = "f"
+        order = "f",
     },
     {
         type = "item-subgroup",
         name = "py-hightech-tier-1",
         group = "py-hightech",
-        order = "ga"
+        order = "ga",
     },
     {
         type = "item-subgroup",
         name = "py-hightech-tier-2",
         group = "py-hightech",
-        order = "gb"
+        order = "gb",
     },
     {
         type = "item-subgroup",
         name = "py-hightech-tier-3",
         group = "py-hightech",
-        order = "gc"
+        order = "gc",
     },
     {
         type = "item-subgroup",
         name = "py-hightech-tier-4",
         group = "py-hightech",
-        order = "gd"
+        order = "gd",
     },
     {
         type = "item-subgroup",
         name = "py-hightech-earnshaw",
         group = "py-hightech",
-        order = "ge"
+        order = "ge",
     },
     {
         type = "item-subgroup",
         name = "py-hightech-quantum",
         group = "production",
-        order = "z"
+        order = "z",
     },
     {
         type = "item-subgroup",
         name = "py-hightech-misc",
         group = "py-hightech",
-        order = "e"
+        order = "e",
     },
     {
         type = "item-subgroup",
         name = "py-hightech-kicalk",
         group = "py-hightech",
-        order = "ea"
+        order = "ea",
     },
     {
         type = "item-subgroup",
         name = "py-hightech-urea",
         group = "py-hightech",
-        order = "eb"
+        order = "eb",
     },
     {
         type = "item-subgroup",
         name = "py-hightech-zipir",
         group = "py-hightech",
-        order = "ec"
+        order = "ec",
     },
     {
         type = "item-subgroup",
         name = "py-hightech-aerogel",
         group = "py-hightech",
-        order = "ed"
+        order = "ed",
     },
 }
 

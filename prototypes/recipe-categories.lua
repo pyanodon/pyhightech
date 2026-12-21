@@ -1,78 +1,78 @@
-data:extend {
+data:extend{
     {
         type = "resource-category",
-        name = "phosphate"
+        name = "phosphate",
     },
     {
         type = "resource-category",
-        name = "rare-earth"
+        name = "rare-earth",
     },
     {
         type = "recipe-category",
-        name = "clay"
+        name = "clay",
     },
     {
         type = "recipe-category",
-        name = "moon"
+        name = "moon",
     },
     {
         type = "recipe-category",
-        name = "auog"
+        name = "auog",
     },
     {
         type = "recipe-category",
-        name = "arum"
+        name = "arum",
     },
     {
         type = "recipe-category",
-        name = "electronic"
+        name = "electronic",
     },
     {
         type = "recipe-category",
-        name = "pulp"
+        name = "pulp",
     },
     {
         type = "recipe-category",
-        name = "chip"
+        name = "chip",
     },
     {
         type = "recipe-category",
-        name = "pcb"
+        name = "pcb",
     },
     {
         type = "recipe-category",
-        name = "fbreactor"
+        name = "fbreactor",
     },
     {
         type = "recipe-category",
-        name = "nano"
+        name = "nano",
     },
     {
         type = "recipe-category",
-        name = "kicalk"
+        name = "kicalk",
     },
     {
         type = "recipe-category",
-        name = "zipir"
+        name = "zipir",
     },
     {
         type = "recipe-category",
-        name = "quantum"
+        name = "quantum",
     },
     {
         type = "recipe-category",
-        name = "pa"
+        name = "pa",
     },
     {
         type = "recipe-category",
-        name = "erase"
+        name = "erase",
     },
     {
         type = "fuel-category",
-        name = "nexelit"
+        name = "nexelit",
     },
     {
         type = "recipe-category",
-        name = "fbreactor"
+        name = "fbreactor",
     },
 }

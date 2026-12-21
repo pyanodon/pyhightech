@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "carbon-sulfide",
     categories = {"hpf"},
@@ -10,11 +10,11 @@ RECIPE {
         {type = "item",  name = "coal",    amount = 5},
     },
     results = {
-        {type = "fluid", name = "carbon-sulfide", amount = 60}
+        {type = "fluid", name = "carbon-sulfide", amount = 60},
     },
 }
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "carbon-sulfide",
     icon = "__pyhightechgraphics__/graphics/icons/carbon-sulfide.png",
@@ -25,5 +25,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-hightech-fluids",
-    order = "c"
+    order = "c",
 }

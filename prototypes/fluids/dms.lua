@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "dms",
     categories = {"arum"},
@@ -13,12 +13,12 @@ RECIPE {
         {type = "item",  name = "stone-wool", amount = 4},
     },
     results = {
-        {type = "fluid", name = "dms", amount = 25}
+        {type = "fluid", name = "dms", amount = 25},
     },
     main_product = "dms",
 }
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "dms",
     icon = "__pyhightechgraphics__/graphics/icons/dms.png",
@@ -29,5 +29,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-hightech-fluids",
-    order = "z"
+    order = "z",
 }

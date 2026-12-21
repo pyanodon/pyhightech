@@ -1,5 +1,5 @@
 if not mods["pyalienlife"] then
-    TECHNOLOGY {
+    TECHNOLOGY{
         type = "technology",
         name = "mukmoux-2",
         icon = "__pycoalprocessinggraphics__/graphics/technology/mukmoux.png",
@@ -15,9 +15,9 @@ if not mods["pyalienlife"] then
             ingredients = {
                 {"automation-science-pack", 1},
                 {"logistic-science-pack",   1},
-                {"chemical-science-pack",   1}
+                {"chemical-science-pack",   1},
             },
-            time = 55
-        }
+            time = 55,
+        },
     }
 end

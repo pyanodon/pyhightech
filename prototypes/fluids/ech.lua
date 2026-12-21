@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ech",
     categories = {"mixer"},
@@ -10,14 +10,14 @@ RECIPE {
         {type = "fluid", name = "hydrogen-chloride", amount = 150},
     },
     results = {
-        {type = "fluid", name = "ech", amount = 30}
+        {type = "fluid", name = "ech", amount = 30},
     },
     main_product = "ech",
     icon = "__pyhightechgraphics__/graphics/icons/mix-ech.png",
-    icon_size = 32
+    icon_size = 32,
 }
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "ech",
     icon = "__pyhightechgraphics__/graphics/icons/ech.png",
@@ -28,5 +28,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-hightech-fluids",
-    order = "c"
+    order = "c",
 }

@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "electronics",
     icon = "__pyhightechgraphics__/graphics/technology/vacuum-tube-electronics.png",
@@ -11,6 +11,6 @@ TECHNOLOGY {
         ingredients = {
             {"automation-science-pack", 1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }

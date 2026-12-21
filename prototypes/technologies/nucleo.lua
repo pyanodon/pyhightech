@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "nucleo",
     icon = "__pyhightechgraphics__/graphics/technology/nucleosyntesis-mk01.png",
@@ -11,13 +11,13 @@ TECHNOLOGY {
         ingredients = {
             {"automation-science-pack", 3},
             {"logistic-science-pack",   2},
-            {"chemical-science-pack",   1}
+            {"chemical-science-pack",   1},
         },
-        time = 55
-    }
+        time = 55,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "nucleo-mk02",
     icon = "__pyhightechgraphics__/graphics/technology/nucleosyntesis-mk02.png",
@@ -31,13 +31,13 @@ TECHNOLOGY {
             {"automation-science-pack", 3},
             {"logistic-science-pack",   2},
             {"chemical-science-pack",   1},
-            {"production-science-pack", 1}
+            {"production-science-pack", 1},
         },
-        time = 55
-    }
+        time = 55,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "nucleo-mk03",
     icon = "__pyhightechgraphics__/graphics/technology/nucleosyntesis-mk03.png",
@@ -53,8 +53,8 @@ TECHNOLOGY {
             {"chemical-science-pack",   1},
             {"military-science-pack",   1},
             {"production-science-pack", 1},
-            {"utility-science-pack",    1}
+            {"utility-science-pack",    1},
         },
-        time = 55
-    }
+        time = 55,
+    },
 }

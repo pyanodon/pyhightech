@@ -3,8 +3,8 @@ local pipe_left = {
         filename = "__pyhightechgraphics__/graphics/entity/pulp-mill/bottom-left.png",
         priority = "low",
         width = 160,
-        height = 248
-    }
+        height = 248,
+    },
 }
 
 local pipe_right = {
@@ -12,11 +12,11 @@ local pipe_right = {
         filename = "__pyhightechgraphics__/graphics/entity/pulp-mill/bottom-right.png",
         priority = "low",
         width = 160,
-        height = 248
-    }
+        height = 248,
+    },
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "pulp-mill",
     energy_required = 2,
@@ -26,14 +26,14 @@ RECIPE {
         {type = "item", name = "pipe",                  amount = 10},
         {type = "item", name = "electric-mining-drill", amount = 1},
         {type = "item", name = "stone-brick",           amount = 30},
-        {type = "item", name = "wood",                  amount = 30}
+        {type = "item", name = "wood",                  amount = 30},
     },
     results = {
-        {type = "item", name = "pulp-mill", amount = 1}
-    }
+        {type = "item", name = "pulp-mill", amount = 1},
+    },
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "pulp-mill",
     icon = "__pyhightechgraphics__/graphics/icons/pulp-mill.png",
@@ -42,10 +42,10 @@ ITEM {
     subgroup = "py-hightech-buildings",
     order = "d",
     place_result = "pulp-mill",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "pulp-mill",
     icon = "__pyhightechgraphics__/graphics/icons/pulp-mill.png",
@@ -67,7 +67,7 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = 0.06
+            pollution = 0.06,
         },
     },
     energy_usage = "150kW",
@@ -81,7 +81,7 @@ ENTITY {
                     line_length = 12,
                     frame_count = 61,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(0, -36)
+                    shift = util.by_pixel(0, -36),
                 },
                 {
                     filename = "__pyhightechgraphics__/graphics/entity/pulp-mill/shadow.png",
@@ -91,9 +91,9 @@ ENTITY {
                     frame_count = 61,
                     animation_speed = 0.4,
                     draw_as_shadow = true,
-                    shift = util.by_pixel(12, 8)
-                }
-            }
+                    shift = util.by_pixel(12, 8),
+                },
+            },
         },
     },
     fluid_boxes_off_when_no_fluid_recipe = true,
@@ -104,61 +104,61 @@ ENTITY {
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {-1.0, -4.04}, nil, nil, pipe_right),
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "input", position = {1.0, 2.0}, direction = defines.direction.south}}
+            pipe_connections = {{flow_direction = "input", position = {1.0, 2.0}, direction = defines.direction.south}},
         },
         {
             production_type = "input",
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {-1.0, -4.04}, nil, nil, pipe_right),
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "input", position = {-1.0, -2.0}, direction = defines.direction.north}}
+            pipe_connections = {{flow_direction = "input", position = {-1.0, -2.0}, direction = defines.direction.north}},
         },
         {
             production_type = "input",
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {-1.0, -4.04}, nil, nil, pipe_right),
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "input", position = {2.0, -1.0}, direction = defines.direction.east}}
+            pipe_connections = {{flow_direction = "input", position = {2.0, -1.0}, direction = defines.direction.east}},
         },
         {
             production_type = "input",
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {-1.0, -4.04}, nil, nil, pipe_right),
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "input", position = {-2.0, 1.0}, direction = defines.direction.west}}
+            pipe_connections = {{flow_direction = "input", position = {-2.0, 1.0}, direction = defines.direction.west}},
         },
         {
             production_type = "output",
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {1.0, -4.04}, nil, nil, pipe_left),
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "output", position = {-1.0, 2.0}, direction = defines.direction.south}}
+            pipe_connections = {{flow_direction = "output", position = {-1.0, 2.0}, direction = defines.direction.south}},
         },
         {
             production_type = "output",
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {1.0, -4.04}, nil, nil, pipe_left),
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "output", position = {-2.0, -1.0}, direction = defines.direction.west}}
+            pipe_connections = {{flow_direction = "output", position = {-2.0, -1.0}, direction = defines.direction.west}},
         },
         {
             production_type = "output",
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {1.0, -4.04}, nil, nil, pipe_left),
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "output", position = {1.0, -2.0}, direction = defines.direction.north}}
+            pipe_connections = {{flow_direction = "output", position = {1.0, -2.0}, direction = defines.direction.north}},
         },
         {
             production_type = "output",
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {1.0, -4.04}, nil, nil, pipe_left),
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "output", position = {2.0, 1.0}, direction = defines.direction.east}}
+            pipe_connections = {{flow_direction = "output", position = {2.0, 1.0}, direction = defines.direction.east}},
         },
     },
     impact_category = "metal-large",
     working_sound = {
         sound = {filename = "__pyhightechgraphics__/sounds/pulp-mill.ogg", volume = 0.8},
         idle_sound = {filename = "__pyhightechgraphics__/sounds/pulp-mill.ogg", volume = 0.3},
-    }
+    },
 }

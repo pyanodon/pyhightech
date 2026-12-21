@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "graphene",
     icon = "__pyhightechgraphics__/graphics/technology/graphene.png",
@@ -13,6 +13,6 @@ TECHNOLOGY {
             {"logistic-science-pack",   1},
             {"chemical-science-pack",   2},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }

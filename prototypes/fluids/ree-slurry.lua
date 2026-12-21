@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ree-slurry",
     categories = {"thickener"},
@@ -6,16 +6,16 @@ RECIPE {
     energy_required = 10,
     ingredients = {
         {type = "fluid", name = "rare-earth-mud", amount = 100},
-        {type = "fluid", name = "sulfuric-acid",  amount = 200}
+        {type = "fluid", name = "sulfuric-acid",  amount = 200},
     },
     results = {
-        {type = "fluid", name = "ree-slurry",        amount = 100},
-        {type = "fluid", name = "tailings", amount = 100}
+        {type = "fluid", name = "ree-slurry", amount = 100},
+        {type = "fluid", name = "tailings",   amount = 100},
     },
     main_product = "ree-slurry",
 }:add_unlock("rare-earth-tech")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "ree-slurry",
     icon = "__pyhightechgraphics__/graphics/icons/rare-earth-slurry.png",
@@ -26,5 +26,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-hightech-fluids",
-    order = "c"
+    order = "c",
 }

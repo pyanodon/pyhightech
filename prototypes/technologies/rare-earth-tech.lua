@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "rare-earth-tech",
     icon = "__pyhightechgraphics__/graphics/technology/rare-earth-tech.png",
@@ -10,8 +10,8 @@ TECHNOLOGY {
         count = 50,
         ingredients = {
             {"automation-science-pack", 2},
-            {"logistic-science-pack",   1}
+            {"logistic-science-pack",   1},
         },
-        time = 65
-    }
+        time = 65,
+    },
 }

@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "supercapacitor",
     icon = "__pyhightechgraphics__/graphics/technology/supercapacitor.png",
@@ -16,8 +16,8 @@ TECHNOLOGY {
             {"automation-science-pack", 1},
             {"logistic-science-pack",   1},
             {"chemical-science-pack",   1},
-            {"production-science-pack", 1}
+            {"production-science-pack", 1},
         },
-        time = 30
-    }
+        time = 30,
+    },
 }

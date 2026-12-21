@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "raw-ralesia-extract",
     categories = {"hydrocyclone"},
@@ -12,10 +12,10 @@ RECIPE {
         {type = "fluid", name = "raw-ralesia-extract", amount = 50},
     },
     icon = "__pyhightechgraphics__/graphics/icons/hydro-ralesia-extract.png",
-    icon_size = 32
+    icon_size = 32,
 }
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "raw-ralesia-extract",
     icon = "__pyhightechgraphics__/graphics/icons/raw-ralesia-extract.png",
@@ -26,5 +26,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-hightech-fluids",
-    order = "b"
+    order = "b",
 }

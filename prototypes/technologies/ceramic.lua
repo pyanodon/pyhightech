@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "ceramic",
     icon = "__pyhightechgraphics__/graphics/technology/ceramics.png",
@@ -11,6 +11,6 @@ TECHNOLOGY {
         ingredients = {
             {"automation-science-pack", 1},
         },
-        time = 30
-    }
+        time = 30,
+    },
 }

@@ -1,4 +1,4 @@
-FLUID {
+FLUID{
     type = "fluid",
     name = "cyanic-acid",
     icon = "__pyhightechgraphics__/graphics/icons/cyanic-acid.png",
@@ -9,5 +9,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-hightech-fluids",
-    order = "a2"
+    order = "a2",
 }

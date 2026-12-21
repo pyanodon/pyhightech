@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "cadaveric-arum",
     icon = "__pyhightechgraphics__/graphics/icons/cadaveric-arum-mk01.png",
@@ -14,8 +14,8 @@ TECHNOLOGY {
         ingredients = {
             {"automation-science-pack", 1},
             {"logistic-science-pack",   1},
-            {"chemical-science-pack",   1}
+            {"chemical-science-pack",   1},
         },
-        time = 30
-    }
+        time = 30,
+    },
 }

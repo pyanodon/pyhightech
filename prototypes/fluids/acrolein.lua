@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "acrolein",
     categories = {"evaporator"},
@@ -9,11 +9,11 @@ RECIPE {
         {type = "fluid", name = "oxygen",   amount = 80},
     },
     results = {
-        {type = "fluid", name = "acrolein", amount = 50}
+        {type = "fluid", name = "acrolein", amount = 50},
     },
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "acrolein2",
     categories = {"chemistry"},
@@ -30,7 +30,7 @@ RECIPE {
     main_product = "acrolein",
 }
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "acrolein",
     icon = "__pyhightechgraphics__/graphics/icons/acrolein.png",
@@ -41,5 +41,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-hightech-fluids",
-    order = "b"
+    order = "b",
 }

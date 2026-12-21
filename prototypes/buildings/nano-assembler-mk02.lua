@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "nano-assembler-mk02",
     energy_required = 0.5,
@@ -10,14 +10,14 @@ RECIPE {
         {type = "item", name = "engine-unit",           amount = 4},
         {type = "item", name = "niobium-plate",         amount = 10},
         {type = "item", name = "low-density-structure", amount = 15},
-        {type = "item", name = "glass",                 amount = 40}
+        {type = "item", name = "glass",                 amount = 40},
     },
     results = {
-        {type = "item", name = "nano-assembler-mk02", amount = 1}
-    }
+        {type = "item", name = "nano-assembler-mk02", amount = 1},
+    },
 }:add_unlock("electronics-machines-2")
 
-ITEM {
+ITEM{
     type = "item",
     name = "nano-assembler-mk02",
     icon = "__pyhightechgraphics__/graphics/icons/nano-assembler-mk02.png",
@@ -26,10 +26,10 @@ ITEM {
     subgroup = "py-hightech-buildings-mk02",
     order = "f",
     place_result = "nano-assembler-mk02",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "nano-assembler-mk02",
     icon = "__pyhightechgraphics__/graphics/icons/nano-assembler-mk02.png",
@@ -51,7 +51,7 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = 0.06
+            pollution = 0.06,
         },
     },
     energy_usage = "650kW",
@@ -65,7 +65,7 @@ ENTITY {
                     line_length = 6,
                     frame_count = 30,
                     animation_speed = 0.4,
-                    shift = util.by_pixel(5, 0)
+                    shift = util.by_pixel(5, 0),
                 },
                 {
                     filename = "__pyhightechgraphics__/graphics/entity/nano-assembler/nano-assembler-mask.png",
@@ -75,9 +75,9 @@ ENTITY {
                     frame_count = 30,
                     animation_speed = 0.4,
                     shift = util.by_pixel(5, 0),
-                    tint = {r = 1.0, g = 0.0, b = 0.0, a = 1.0}
+                    tint = {r = 1.0, g = 0.0, b = 0.0, a = 1.0},
                 },
-            }
+            },
         },
     },
     fluid_boxes_off_when_no_fluid_recipe = true,
@@ -88,33 +88,33 @@ ENTITY {
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "input", position = {0.0, -3.0}, direction = defines.direction.north}}
+            pipe_connections = {{flow_direction = "input", position = {0.0, -3.0}, direction = defines.direction.north}},
         },
         {
             production_type = "input",
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "input", position = {0.0, 3.0}, direction = defines.direction.south}}
+            pipe_connections = {{flow_direction = "input", position = {0.0, 3.0}, direction = defines.direction.south}},
         },
         {
             production_type = "output",
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "output", position = {-3.0, 0.0}, direction = defines.direction.west}}
+            pipe_connections = {{flow_direction = "output", position = {-3.0, 0.0}, direction = defines.direction.west}},
         },
         {
             production_type = "output",
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "output", position = {3.0, 0.0}, direction = defines.direction.east}}
+            pipe_connections = {{flow_direction = "output", position = {3.0, 0.0}, direction = defines.direction.east}},
         },
     },
     impact_category = "metal-large",
     working_sound = {
         sound = {filename = "__pyhightechgraphics__/sounds/nano-assembler.ogg", volume = 2.0},
         idle_sound = {filename = "__pyhightechgraphics__/sounds/nano-assembler.ogg", volume = 0.3},
-    }
+    },
 }

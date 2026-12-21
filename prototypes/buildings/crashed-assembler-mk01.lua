@@ -1,6 +1,6 @@
 local sounds = require "__base__.prototypes.entity.sounds"
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "crash-site-assembling-machine-1-repaired",
     icon = "__pyhightechgraphics__/graphics/icons/crash-site-assembling-machine-1-repaired.png",
@@ -19,8 +19,8 @@ ENTITY {
         mining_time = 0.5,
         results = {
             {type = "item", name = "electronic-circuit", amount = 100},
-            {type = "item", name = "iron-plate",         amount = 50}
-        }
+            {type = "item", name = "iron-plate",         amount = 50},
+        },
     },
     alert_icon_shift = util.by_pixel(-3, -12),
     integration_patch_render_layer = "decals",
@@ -32,7 +32,7 @@ ENTITY {
         shift = util.by_pixel(-31, 12),
         frame_count = 1,
         line_length = 1,
-        scale = 0.5
+        scale = 0.5,
     },
 
     graphics_set = {
@@ -48,9 +48,9 @@ ENTITY {
                     shift = util.by_pixel(12, -8),
                     blend_mode = "additive",
                     animation_speed = 2,
-                    scale = 0.5
-                }
-            }
+                    scale = 0.5,
+                },
+            },
         },
         animation = {
             layers = {
@@ -64,9 +64,9 @@ ENTITY {
                     draw_as_shadow = true,
                     shift = util.by_pixel(4, 6),
                     animation_speed = 2,
-                    scale = 0.5
-                }
-            }
+                    scale = 0.5,
+                },
+            },
         },
     },
     crafting_categories = {"crafting", "advanced-crafting", "handcrafting"},
@@ -75,8 +75,8 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = 4
-        }
+            pollution = 4,
+        },
     },
     energy_usage = "90kW",
     -- ingredient_count = 2,
@@ -90,13 +90,13 @@ ENTITY {
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "output", position = {-1, 1.0}, direction = defines.direction.south}}
+            pipe_connections = {{flow_direction = "output", position = {-1, 1.0}, direction = defines.direction.south}},
         },
     },
     impact_category = "metal-large",
     working_sound = {
-        sound = {{filename = "__pyhightechgraphics__/sounds/assembling-machine-repaired-1.ogg", volume = 0.8}}
+        sound = {{filename = "__pyhightechgraphics__/sounds/assembling-machine-repaired-1.ogg", volume = 0.8}},
         -- idle_sound = { filename = "__base__/sound/idle1.ogg", volume = 0.3 },
         -- max_sounds_per_prototype = 2,
-    }
+    },
 }

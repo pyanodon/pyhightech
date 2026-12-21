@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bacteria-2",
     categories = {"genlab"},
@@ -10,12 +10,12 @@ RECIPE {
         {type = "item",  name = "ground-sample01", amount = 8},
     },
     results = {
-        {type = "fluid", name = "bacteria-2", amount = 100}
+        {type = "fluid", name = "bacteria-2", amount = 100},
     },
     main_product = "bacteria-2",
 }
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "bacteria-2",
     icon = "__pyhightechgraphics__/graphics/icons/bacteria-2.png",
@@ -26,5 +26,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-hightech-fluids",
-    order = "c"
+    order = "c",
 }

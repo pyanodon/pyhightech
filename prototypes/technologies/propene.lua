@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "propene",
     icon = "__pyhightechgraphics__/graphics/technology/propene.png",
@@ -12,8 +12,8 @@ TECHNOLOGY {
         count = 50,
         ingredients = {
             {"automation-science-pack", 1},
-            {"logistic-science-pack",   1}
+            {"logistic-science-pack",   1},
         },
-        time = 30
-    }
+        time = 30,
+    },
 }

@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "quantum-computer",
     energy_required = 0.5,
@@ -14,11 +14,11 @@ RECIPE {
         {type = "item", name = "control-unit",                  amount = 6},
     },
     results = {
-        {type = "item", name = "quantum-computer", amount = 1}
-    }
+        {type = "item", name = "quantum-computer", amount = 1},
+    },
 }:add_unlock("space-science-pack")
 
-ITEM {
+ITEM{
     type = "item",
     name = "quantum-computer",
     icon = "__pyhightechgraphics__/graphics/icons/quantum-computer.png",
@@ -27,10 +27,10 @@ ITEM {
     subgroup = "py-hightech-buildings",
     order = "d",
     place_result = "quantum-computer",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "quantum-computer",
     icon = "__pyhightechgraphics__/graphics/icons/quantum-computer.png",
@@ -52,7 +52,7 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = 0.06
+            pollution = 0.06,
         },
     },
     energy_usage = "6000kW",
@@ -70,9 +70,9 @@ ENTITY {
                     line_length = 5,
                     width = 384,
                     height = 384,
-                    animation_speed = 0.4
-                }
-            }
+                    animation_speed = 0.4,
+                },
+            },
         },
         animation = {
             layers = {
@@ -81,7 +81,7 @@ ENTITY {
                     width = 384,
                     height = 384,
                     frame_count = 1,
-                    shift = util.by_pixel(0, 0)
+                    shift = util.by_pixel(0, 0),
                 },
                 {
                     filename = "__pyhightechgraphics__/graphics/entity/quantum-computer/shadow.png",
@@ -89,9 +89,9 @@ ENTITY {
                     height = 384,
                     frame_count = 1,
                     draw_as_shadow = true,
-                    shift = util.by_pixel(15, 0)
-                }
-            }
+                    shift = util.by_pixel(15, 0),
+                },
+            },
         },
     },
     fluid_boxes_off_when_no_fluid_recipe = false,
@@ -102,19 +102,19 @@ ENTITY {
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "input", position = {2.5, 5.5}, direction = defines.direction.south}}
+            pipe_connections = {{flow_direction = "input", position = {2.5, 5.5}, direction = defines.direction.south}},
         },
         {
             production_type = "input",
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "input", position = {-2.5, 5.5}, direction = defines.direction.south}}
+            pipe_connections = {{flow_direction = "input", position = {-2.5, 5.5}, direction = defines.direction.south}},
         },
     },
     impact_category = "metal-large",
     working_sound = {
         sound = {filename = "__pyhightechgraphics__/sounds/quantum-computer.ogg", volume = 1.4},
         idle_sound = {filename = "__pyhightechgraphics__/sounds/quantum-computer.ogg", volume = 1.0},
-    }
+    },
 }

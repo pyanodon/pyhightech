@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "fiberboard",
     icon = "__pyhightechgraphics__/graphics/technology/fiberboard-mk01.png",
@@ -16,11 +16,11 @@ TECHNOLOGY {
             {"automation-science-pack", 1},
             {"logistic-science-pack",   1},
         },
-        time = 30
-    }
+        time = 30,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "fiberboard-mk02",
     icon = "__pyhightechgraphics__/graphics/technology/fiberboard-mk02.png",
@@ -36,6 +36,6 @@ TECHNOLOGY {
             {"logistic-science-pack",   1},
             {"chemical-science-pack",   1},
         },
-        time = 30
-    }
+        time = 30,
+    },
 }

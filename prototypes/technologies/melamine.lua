@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "melamine",
     icon = "__pyhightechgraphics__/graphics/technology/melamine.png",
@@ -16,6 +16,6 @@ TECHNOLOGY {
             {"automation-science-pack", 1},
             {"logistic-science-pack",   1},
         },
-        time = 30
-    }
+        time = 30,
+    },
 }

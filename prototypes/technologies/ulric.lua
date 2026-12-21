@@ -1,5 +1,5 @@
 if not mods["pyalienlife"] then
-    TECHNOLOGY {
+    TECHNOLOGY{
         type = "technology",
         name = "ulric-2",
         icon = "__pycoalprocessinggraphics__/graphics/technology/ulric.png", --TODO
@@ -14,13 +14,13 @@ if not mods["pyalienlife"] then
             count = 100,
             ingredients = {
                 {"automation-science-pack", 1},
-                {"logistic-science-pack",   1}
+                {"logistic-science-pack",   1},
             },
-            time = 55
-        }
+            time = 55,
+        },
     }
 
-    TECHNOLOGY {
+    TECHNOLOGY{
         type = "technology",
         name = "ulric-3",
         icon = "__pycoalprocessinggraphics__/graphics/technology/ulric.png", --TODO
@@ -35,9 +35,9 @@ if not mods["pyalienlife"] then
             ingredients = {
                 {"automation-science-pack", 1},
                 {"logistic-science-pack",   1},
-                {"chemical-science-pack",   1}
+                {"chemical-science-pack",   1},
             },
-            time = 55
-        }
+            time = 55,
+        },
     }
 end

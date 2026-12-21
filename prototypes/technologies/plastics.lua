@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "plastics-mk02",
     icon = "__pyhightechgraphics__/graphics/technology/plastics-mk02.png",
@@ -16,12 +16,12 @@ TECHNOLOGY {
             {"logistic-science-pack",   1},
             {"chemical-science-pack",   1},
         },
-        time = 30
-    }
+        time = 30,
+    },
 }
 
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "plastics-mk03",
     icon = "__pyhightechgraphics__/graphics/technology/plastics-mk03.png",
@@ -40,12 +40,12 @@ TECHNOLOGY {
             {"chemical-science-pack",   1},
             {"production-science-pack", 1},
         },
-        time = 30
-    }
+        time = 30,
+    },
 }
 
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "plastics-mk04",
     icon = "__pyhightechgraphics__/graphics/technology/plastics-mk04.png",
@@ -64,6 +64,6 @@ TECHNOLOGY {
             {"chemical-science-pack",   1},
             {"production-science-pack", 1},
         },
-        time = 30
-    }
+        time = 30,
+    },
 }
