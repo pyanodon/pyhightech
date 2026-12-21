@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "integrated-circuits-1",
     icon = "__pyhightechgraphics__/graphics/technology/small-scale-integrated-circuits.png",
@@ -12,11 +12,11 @@ TECHNOLOGY {
             {"automation-science-pack", 1},
             {"logistic-science-pack",   1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "integrated-circuits-2",
     icon = "__pyhightechgraphics__/graphics/technology/medium-scale-integrated-circuits.png",
@@ -31,11 +31,11 @@ TECHNOLOGY {
             {"logistic-science-pack",   1},
             {"chemical-science-pack",   1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "integrated-circuits-3",
     icon = "__pyhightechgraphics__/graphics/technology/large-scale-integrated-circuits.png",
@@ -51,6 +51,6 @@ TECHNOLOGY {
             {"chemical-science-pack",   1},
             {"production-science-pack", 1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }

@@ -1,5 +1,5 @@
 if not mods["pyalienlife"] then
-    TECHNOLOGY {
+    TECHNOLOGY{
         type = "technology",
         name = "biotech",
         icon = "__pyfusionenergygraphics__/graphics/icons/bio-reactor.png", --TODO: get it from PyAl
@@ -16,9 +16,9 @@ if not mods["pyalienlife"] then
                 {"automation-science-pack", 1},
                 {"logistic-science-pack",   1},
                 {"chemical-science-pack",   1},
-                {"production-science-pack", 1}
+                {"production-science-pack", 1},
             },
-            time = 30
-        }
+            time = 30,
+        },
     }
 end

@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "propene",
     categories = {"gasifier"},
@@ -7,16 +7,16 @@ RECIPE {
     ingredients = {
         {type = "fluid", name = "syngas",     amount = 60},
         {type = "fluid", name = "steam",      amount = 200},
-        {type = "item",  name = "iron-plate", amount = 4}
+        {type = "item",  name = "iron-plate", amount = 4},
     },
     results = {
         {type = "fluid", name = "propene", amount = 60},
-        {type = "fluid", name = "water",   amount = 50}
+        {type = "fluid", name = "water",   amount = 50},
     },
     main_product = "propene",
 }
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "propene",
     icon = "__pyhightechgraphics__/graphics/icons/propene.png",
@@ -27,5 +27,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-hightech-fluids",
-    order = "b"
+    order = "b",
 }

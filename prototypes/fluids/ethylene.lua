@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ethylene",
     categories = {"gasifier"},
@@ -7,16 +7,16 @@ RECIPE {
     ingredients = {
         {type = "fluid", name = "methane",       amount = 50},
         {type = "fluid", name = "pressured-air", amount = 200},
-        {type = "item",  name = "iron-oxide",    amount = 2}
+        {type = "item",  name = "iron-oxide",    amount = 2},
     },
     results = {
         {type = "fluid", name = "ethylene", amount = 60},
-        {type = "fluid", name = "water",    amount = 50}
+        {type = "fluid", name = "water",    amount = 50},
     },
     main_product = "ethylene",
 }:add_unlock("ethylene")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "ethylene",
     icon = "__pyhightechgraphics__/graphics/icons/ethylene.png",
@@ -27,5 +27,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-hightech-fluids",
-    order = "b"
+    order = "b",
 }

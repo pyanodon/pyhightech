@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "soaked-gel",
     categories = {"washer"},
@@ -13,7 +13,7 @@ RECIPE {
     },
 }:add_unlock("aerogel")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "soaked-gel",
     icon = "__pyhightechgraphics__/graphics/icons/soaked-gel.png",
@@ -24,5 +24,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-hightech-aerogel",
-    order = "c"
+    order = "c",
 }

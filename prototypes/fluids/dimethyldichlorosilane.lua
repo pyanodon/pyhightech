@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "dimethyldichlorosilane",
     categories = {"fbreactor"},
@@ -10,12 +10,12 @@ RECIPE {
         {type = "item",  name = "crushed-copper", amount = 10},
     },
     results = {
-        {type = "fluid", name = "dimethyldichlorosilane", amount = 50}
+        {type = "fluid", name = "dimethyldichlorosilane", amount = 50},
     },
     main_product = "dimethyldichlorosilane",
 }:add_unlock("graphene")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "dimethyldichlorosilane",
     icon = "__pyhightechgraphics__/graphics/icons/dimethyldichlorosilane.png",
@@ -26,5 +26,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-hightech-fluids",
-    order = "c"
+    order = "c",
 }

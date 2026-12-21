@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "chipshooter-mk02",
     energy_required = 0.5,
@@ -8,14 +8,14 @@ RECIPE {
         {type = "item", name = "engine-unit",      amount = 4},
         {type = "item", name = "nexelit-plate",    amount = 20},
         {type = "item", name = "advanced-circuit", amount = 15},
-        {type = "item", name = "chipshooter-mk01", amount = 1}
+        {type = "item", name = "chipshooter-mk01", amount = 1},
     },
     results = {
-        {type = "item", name = "chipshooter-mk02", amount = 1}
-    }
+        {type = "item", name = "chipshooter-mk02", amount = 1},
+    },
 }:add_unlock("electronics-machines-1")
 
-ITEM {
+ITEM{
     type = "item",
     name = "chipshooter-mk02",
     icon = "__pyhightechgraphics__/graphics/icons/chipshooter-mk02.png",
@@ -24,10 +24,10 @@ ITEM {
     subgroup = "py-hightech-buildings-mk02",
     order = "b",
     place_result = "chipshooter-mk02",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "chipshooter-mk02",
     icon = "__pyhightechgraphics__/graphics/icons/chipshooter-mk02.png",
@@ -48,7 +48,7 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = 0.06
+            pollution = 0.06,
         },
     },
     energy_usage = "300kW",
@@ -63,7 +63,7 @@ ENTITY {
                     line_length = 32,
                     frame_count = 150,
                     animation_speed = 0.3,
-                    shift = util.by_pixel(-53, -64)
+                    shift = util.by_pixel(-53, -64),
                 },
                 {
                     filename = "__pyhightechgraphics__/graphics/entity/chipshooter/1-mask.png",
@@ -73,7 +73,7 @@ ENTITY {
                     frame_count = 150,
                     animation_speed = 0.3,
                     shift = util.by_pixel(-53, -64),
-                    tint = {r = 1.0, g = 0.0, b = 0.0, a = 1.0}
+                    tint = {r = 1.0, g = 0.0, b = 0.0, a = 1.0},
                 },
                 {
                     filename = "__pyhightechgraphics__/graphics/entity/chipshooter/2.png",
@@ -82,7 +82,7 @@ ENTITY {
                     line_length = 32,
                     frame_count = 150,
                     animation_speed = 0.3,
-                    shift = util.by_pixel(11, -64)
+                    shift = util.by_pixel(11, -64),
                 },
                 {
                     filename = "__pyhightechgraphics__/graphics/entity/chipshooter/2-mask.png",
@@ -92,7 +92,7 @@ ENTITY {
                     frame_count = 150,
                     animation_speed = 0.3,
                     shift = util.by_pixel(11, -64),
-                    tint = {r = 1.0, g = 0.0, b = 0.0, a = 1.0}
+                    tint = {r = 1.0, g = 0.0, b = 0.0, a = 1.0},
                 },
                 {
                     filename = "__pyhightechgraphics__/graphics/entity/chipshooter/3.png",
@@ -101,7 +101,7 @@ ENTITY {
                     line_length = 32,
                     frame_count = 150,
                     animation_speed = 0.3,
-                    shift = util.by_pixel(61, -64)
+                    shift = util.by_pixel(61, -64),
                 },
                 {
                     filename = "__pyhightechgraphics__/graphics/entity/chipshooter/3-mask.png",
@@ -111,7 +111,7 @@ ENTITY {
                     frame_count = 150,
                     animation_speed = 0.3,
                     shift = util.by_pixel(61, -64),
-                    tint = {r = 1.0, g = 0.0, b = 0.0, a = 1.0}
+                    tint = {r = 1.0, g = 0.0, b = 0.0, a = 1.0},
                 },
                 {
                     filename = "__pyhightechgraphics__/graphics/entity/chipshooter/shadow.png",
@@ -121,14 +121,14 @@ ENTITY {
                     frame_count = 150,
                     animation_speed = 0.3,
                     draw_as_shadow = true,
-                    shift = util.by_pixel(72, 0)
-                }
-            }
+                    shift = util.by_pixel(72, 0),
+                },
+            },
         },
     },
     impact_category = "metal-large",
     working_sound = {
         sound = {filename = "__pyhightechgraphics__/sounds/chipshooter.ogg", volume = 0.9},
         idle_sound = {filename = "__pyhightechgraphics__/sounds/chipshooter.ogg", volume = 0.3},
-    }
+    },
 }

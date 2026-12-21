@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "methane-co2",
     categories = {"moon"},
@@ -9,12 +9,12 @@ RECIPE {
         {type = "fluid", name = "carbon-dioxide", amount = 100},
     },
     results = {
-        {type = "fluid", name = "methane", amount = 40}
+        {type = "fluid", name = "methane", amount = 40},
     },
     main_product = "methane",
 }:add_unlock("moondrop")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "methane-py-fertilizer",
     categories = {"moon"},
@@ -25,12 +25,12 @@ RECIPE {
         {type = "item",  name = "fertilizer", amount = 1},
     },
     results = {
-        {type = "fluid", name = "methane", amount = 80}
+        {type = "fluid", name = "methane", amount = 80},
     },
     main_product = "methane",
 }
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "methane",
     icon = "__pyhightechgraphics__/graphics/icons/methane.png",
@@ -41,5 +41,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-hightech-fluids",
-    order = "a"
+    order = "a",
 }

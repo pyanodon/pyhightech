@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ralesia-extract",
     categories = {"carbonfilter"},
@@ -9,11 +9,11 @@ RECIPE {
         {type = "item",  name = "biofilm",             amount = 1},
     },
     results = {
-        {type = "fluid", name = "ralesia-extract", amount = 100}
+        {type = "fluid", name = "ralesia-extract", amount = 100},
     },
 }
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "ralesia-extract",
     icon = "__pyhightechgraphics__/graphics/icons/ralesia-extract.png",
@@ -24,5 +24,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-hightech-fluids",
-    order = "c"
+    order = "c",
 }

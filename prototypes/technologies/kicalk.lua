@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "kicalk",
     icon = "__pyhightechgraphics__/graphics/technology/kicalk.png",
@@ -11,12 +11,12 @@ TECHNOLOGY {
         ingredients = {
             {"automation-science-pack", 1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }
 
 if not mods["pyalienlife"] then
-    TECHNOLOGY {
+    TECHNOLOGY{
         type = "technology",
         name = "kicalk-2",
         icon = "__pyhightechgraphics__/graphics/technology/kicalk.png", --TODO
@@ -32,7 +32,7 @@ if not mods["pyalienlife"] then
                 {"automation-science-pack", 1},
                 {"logistic-science-pack",   1},
             },
-            time = 50
-        }
+            time = 50,
+        },
     }
 end

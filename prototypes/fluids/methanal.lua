@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "methanal",
     categories = {"hpf"},
@@ -6,15 +6,15 @@ RECIPE {
     energy_required = 4,
     ingredients = {
         {type = "fluid", name = "methane",      amount = 60},
-        {type = "item",  name = "copper-plate", amount = 5}
+        {type = "item",  name = "copper-plate", amount = 5},
     },
     results = {
-        {type = "fluid", name = "methanal", amount = 50}
+        {type = "fluid", name = "methanal", amount = 50},
     },
     main_product = "methanal",
 }:add_unlock("electronics")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "methanal",
     icon = "__pyhightechgraphics__/graphics/icons/methanal.png",
@@ -25,5 +25,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-hightech-fluids",
-    order = "b"
+    order = "b",
 }

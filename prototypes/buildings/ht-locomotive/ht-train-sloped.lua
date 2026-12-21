@@ -19,7 +19,7 @@ updates.locomotive =
                         priority = "very-low",
                         direction_count = 160,
                         scale = 0.52,
-                        usage = "train"
+                        usage = "train",
                     }
                 ),
                 util.sprite_load("__pyhightechgraphics__/graphics/entity/ht-locomotive/sloped/loco-mask-sloped",
@@ -31,12 +31,12 @@ updates.locomotive =
                         draw_as_glow = true,
                         blend_mode = "additive",
                         scale = 0.52,
-                        usage = "train"
+                        usage = "train",
                     }
-                )
-            }
-        }
-    }
+                ),
+            },
+        },
+    },
 }
 
 updates.fluid_wagon =
@@ -54,7 +54,7 @@ updates.fluid_wagon =
                         priority = "very-low",
                         direction_count = 160,
                         scale = 0.6,
-                        usage = "train"
+                        usage = "train",
                     }
                 ),
                 util.sprite_load("__pyhightechgraphics__/graphics/entity/ht-generic-fluid-wagon/sloped/fluid-mask-sloped",
@@ -66,12 +66,12 @@ updates.fluid_wagon =
                         tint = {r = 0.878, g = 1.0, b = 1.0, a = 1.0},
                         blend_mode = "additive",
                         scale = 0.6,
-                        usage = "train"
+                        usage = "train",
                     }
-                )
-            }
-        }
-    }
+                ),
+            },
+        },
+    },
 }
 
 updates.cargo_wagon =
@@ -89,7 +89,7 @@ updates.cargo_wagon =
                         priority = "very-low",
                         direction_count = 160,
                         scale = 0.52,
-                        usage = "train"
+                        usage = "train",
                     }
                 ),
                 util.sprite_load("__pyhightechgraphics__/graphics/entity/ht-generic-wagon/sloped/wagon-mask-sloped",
@@ -100,12 +100,12 @@ updates.cargo_wagon =
                         draw_as_glow = true,
                         blend_mode = "additive",
                         scale = 0.52,
-                        usage = "train"
+                        usage = "train",
                     }
-                )
-            }
-        }
-    }
+                ),
+            },
+        },
+    },
 }
 
 

@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "earnshaw-theorem",
     icon = "__pyhightechgraphics__/graphics/technology/earnshaw-theorem.png",
@@ -12,8 +12,8 @@ TECHNOLOGY {
             {"automation-science-pack", 3},
             {"logistic-science-pack",   2},
             {"chemical-science-pack",   1},
-            {"production-science-pack", 1}
+            {"production-science-pack", 1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }

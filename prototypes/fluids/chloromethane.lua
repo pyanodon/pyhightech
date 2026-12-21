@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "chloromethane",
     categories = {"methanol"},
@@ -9,12 +9,12 @@ RECIPE {
         {type = "fluid", name = "sulfuric-acid", amount = 50},
     },
     results = {
-        {type = "fluid", name = "chloromethane", amount = 30}
+        {type = "fluid", name = "chloromethane", amount = 30},
     },
     main_product = "chloromethane",
 }:add_unlock("graphene")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "chloromethane",
     icon = "__pyhightechgraphics__/graphics/icons/chloromethane.png",
@@ -25,5 +25,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-hightech-fluids",
-    order = "c"
+    order = "c",
 }

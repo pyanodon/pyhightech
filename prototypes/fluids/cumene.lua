@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "cumene",
     categories = {"fbreactor"},
@@ -8,15 +8,15 @@ RECIPE {
         {type = "fluid", name = "benzene",         amount = 50},
         {type = "fluid", name = "phosphoric-acid", amount = 50},
         {type = "fluid", name = "propene",         amount = 50},
-        {type = "item",  name = "ceramic",         amount = 5}
+        {type = "item",  name = "ceramic",         amount = 5},
     },
     results = {
-        {type = "fluid", name = "cumene", amount = 100}
+        {type = "fluid", name = "cumene", amount = 100},
     },
     main_product = "cumene",
 }
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "cumene",
     icon = "__pyhightechgraphics__/graphics/icons/cumene.png",
@@ -27,5 +27,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-hightech-fluids",
-    order = "c"
+    order = "c",
 }

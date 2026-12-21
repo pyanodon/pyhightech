@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "phosphate-mine",
     energy_required = 0.5,
@@ -8,14 +8,14 @@ RECIPE {
         --{type = "item", name = "automated-factory-mk01", amount = 1},
         {type = "item", name = "iron-plate",          amount = 60},
         {type = "item", name = "jaw-crusher",         amount = 1},
-        {type = "item", name = "electronic-circuit",  amount = 40}
+        {type = "item", name = "electronic-circuit",  amount = 40},
     },
     results = {
-        {type = "item", name = "phosphate-mine", amount = 1}
-    }
+        {type = "item", name = "phosphate-mine", amount = 1},
+    },
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "phosphate-mine",
     icon = "__pyhightechgraphics__/graphics/icons/phosphate-mine.png",
@@ -24,10 +24,10 @@ ITEM {
     subgroup = "py-hightech-buildings",
     order = "a",
     place_result = "phosphate-mine",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "mining-drill",
     name = "phosphate-mine",
     icon = "__pyhightechgraphics__/graphics/icons/phosphate-mine.png",
@@ -48,8 +48,8 @@ ENTITY {
         pipe_connections = {
             {position = {-4.0, 0}, direction = defines.direction.west},
             {position = {4.0, 0},  direction = defines.direction.east},
-            {position = {0, 4.0},  direction = defines.direction.south}
-        }
+            {position = {0, 4.0},  direction = defines.direction.south},
+        },
     },
     module_slots = 4,
     allowed_effects = {"consumption", "speed", "productivity"},
@@ -61,16 +61,16 @@ ENTITY {
         effectivity = 3,
         fuel_inventory_size = 1,
         emissions_per_minute = {
-            pollution = 0.06
+            pollution = 0.06,
         },
         smoke =
         {
             {
                 name = "smoke",
                 deviation = {0.1, 0.1},
-                frequency = 3
-            }
-        }
+                frequency = 3,
+            },
+        },
     },
     energy_usage = "500kW",
     resource_searching_radius = 0.49,
@@ -78,7 +78,7 @@ ENTITY {
     radius_visualisation_picture = {
         filename = "__base__/graphics/entity/electric-mining-drill/electric-mining-drill-radius-visualization.png",
         width = 12,
-        height = 12
+        height = 12,
     },
     circuit_connector = circuit_connector_definitions["phosphate-mine"],
     circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
@@ -92,7 +92,7 @@ ENTITY {
                     line_length = 14,
                     frame_count = 70,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(-72, 0)
+                    shift = util.by_pixel(-72, 0),
                 },
                 {
                     filename = "__pyhightechgraphics__/graphics/entity/phosphate-mine/phosphate-right.png",
@@ -101,7 +101,7 @@ ENTITY {
                     line_length = 14,
                     frame_count = 70,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(72, 0)
+                    shift = util.by_pixel(72, 0),
                 },
                 {
                     filename = "__pyhightechgraphics__/graphics/entity/phosphate-mine/shadow-left.png",
@@ -111,7 +111,7 @@ ENTITY {
                     line_length = 12,
                     frame_count = 70,
                     draw_as_shadow = true,
-                    shift = util.by_pixel(-70, 6)
+                    shift = util.by_pixel(-70, 6),
                 },
                 {
                     filename = "__pyhightechgraphics__/graphics/entity/phosphate-mine/shadow-right.png",
@@ -121,14 +121,14 @@ ENTITY {
                     line_length = 12,
                     frame_count = 70,
                     draw_as_shadow = true,
-                    shift = util.by_pixel(80, 6)
-                }
-            }
+                    shift = util.by_pixel(80, 6),
+                },
+            },
         },
     },
     impact_category = "metal-large",
     working_sound = {
         sound = {filename = "__pyhightechgraphics__/sounds/phosphate-mine.ogg", volume = 1.0},
         idle_sound = {filename = "__pyhightechgraphics__/sounds/phosphate-mine.ogg", volume = 0.3},
-    }
+    },
 }

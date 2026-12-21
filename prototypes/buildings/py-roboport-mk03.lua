@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "py-roboport-mk03",
     energy_required = 1,
@@ -7,14 +7,14 @@ RECIPE {
         {type = "item", name = "py-roboport-mk02",     amount = 1},
         {type = "item", name = "electric-engine-unit", amount = 1},
         {type = "item", name = "super-alloy",          amount = 50},
-        {type = "item", name = "processing-unit",      amount = 10}
+        {type = "item", name = "processing-unit",      amount = 10},
     },
     results = {
-        {type = "item", name = "py-roboport-mk03", amount = 1}
-    }
+        {type = "item", name = "py-roboport-mk03", amount = 1},
+    },
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "py-roboport-mk03",
     icon = "__pyhightechgraphics__/graphics/icons/py-roboport-mk03.png",
@@ -23,10 +23,10 @@ ITEM {
     subgroup = "py-hightech-buildings",
     order = "a",
     place_result = "py-roboport-mk03",
-    stack_size = 10
+    stack_size = 10,
 }:subgroup_order("py-stations", "a")
 
-ENTITY {
+ENTITY{
     type = "roboport",
     name = "py-roboport-mk03",
     icon = "__pyhightechgraphics__/graphics/icons/py-roboport-mk03.png",
@@ -40,19 +40,19 @@ ENTITY {
     resistances = {
         {
             type = "fire",
-            percent = 100
+            percent = 100,
         },
         {
             type = "impact",
-            percent = 100
-        }
+            percent = 100,
+        },
     },
     dying_explosion = "big-explosion",
     energy_source = {
         type = "electric",
         usage_priority = "secondary-input",
         input_flow_limit = "7MW",
-        buffer_capacity = "500MJ"
+        buffer_capacity = "500MJ",
     },
     recharge_minimum = "40MJ",
     energy_usage = "70kW",
@@ -95,7 +95,7 @@ ENTITY {
                 draw_as_glow = true,
                 shift = util.by_pixel(0, -0),
             },
-        }
+        },
     },
     base_patch = {
         filename = "__pyhightechgraphics__/graphics/entity/roboport-mk03/patch.png",
@@ -126,7 +126,7 @@ ENTITY {
                 draw_as_glow = true,
                 shift = util.by_pixel(0, -0),
             },
-        }
+        },
     },
     door_animation_up = {
         filename = "__pyhightechgraphics__/graphics/icons/filler.png",
@@ -151,13 +151,13 @@ ENTITY {
         draw_as_glow = true,
         line_length = 10,
         shift = util.by_pixel(-0, -0),
-        animation_speed = 0.5
+        animation_speed = 0.5,
     },
     impact_category = "metal-large",
     working_sound = {
-        sound = {filename = "__base__/sound/roboport-working.ogg", volume = 0.6, audible_distance_modifier = 0.5,},
+        sound = {filename = "__base__/sound/roboport-working.ogg", volume = 0.6, audible_distance_modifier = 0.5},
         max_sounds_per_prototype = 3,
-        probability = 1 / (5 * 60) -- average pause between the sound is 5 seconds
+        probability = 1 / (5 * 60), -- average pause between the sound is 5 seconds
     },
     recharging_light = {intensity = 0.4, size = 5, color = {r = 1.0, g = 1.0, b = 1.0}},
     request_to_open_door_timeout = 15,
@@ -167,22 +167,22 @@ ENTITY {
     open_door_trigger_effect = {
         {
             type = "play-sound",
-            sound = {filename = "__base__/sound/roboport-door.ogg", volume = 0.4}
-        }
+            sound = {filename = "__base__/sound/roboport-door.ogg", volume = 0.4},
+        },
     },
     close_door_trigger_effect = {
         {
             type = "play-sound",
-            sound = {filename = "__base__/sound/roboport-door.ogg", volume = 0.4}
-        }
+            sound = {filename = "__base__/sound/roboport-door.ogg", volume = 0.4},
+        },
     },
     circuit_connector = {
         sprites = _G.circuit_connector_definitions["roboport"].sprites,
-        points = _G.circuit_connector_definitions["roboport"].points
+        points = _G.circuit_connector_definitions["roboport"].points,
     },
     circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
     default_available_logistic_output_signal = {type = "virtual", name = "signal-X"},
     default_total_logistic_output_signal = {type = "virtual", name = "signal-Y"},
     default_available_construction_output_signal = {type = "virtual", name = "signal-Z"},
-    default_total_construction_output_signal = {type = "virtual", name = "signal-T"}
+    default_total_construction_output_signal = {type = "virtual", name = "signal-T"},
 }

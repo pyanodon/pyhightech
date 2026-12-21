@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ree-solution",
     categories = {"fluid-separator"},
@@ -16,7 +16,7 @@ RECIPE {
 }:add_unlock("rare-earth-tech")
 
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "ree-solution",
     icon = "__pyhightechgraphics__/graphics/icons/ree-solution.png",
@@ -27,5 +27,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-hightech-fluids",
-    order = "c"
+    order = "c",
 }

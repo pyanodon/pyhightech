@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "semiconductor-doping",
     icon = "__pyhightechgraphics__/graphics/technology/semiconductor-doping-mk01.png",
@@ -10,13 +10,13 @@ TECHNOLOGY {
         count = 45,
         ingredients = {
             {"automation-science-pack", 2},
-            {"logistic-science-pack",   1}
+            {"logistic-science-pack",   1},
         },
-        time = 65
-    }
+        time = 65,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "semiconductor-doping-mk02",
     icon = "__pyhightechgraphics__/graphics/technology/semiconductor-doping-mk02.png",
@@ -31,8 +31,8 @@ TECHNOLOGY {
         ingredients = {
             {"automation-science-pack", 1},
             {"logistic-science-pack",   1},
-            {"chemical-science-pack",   1}
+            {"chemical-science-pack",   1},
         },
-        time = 30
-    }
+        time = 30,
+    },
 }

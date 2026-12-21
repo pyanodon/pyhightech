@@ -2,12 +2,12 @@
 data.raw.planet.nauvis.map_gen_settings.autoplace_controls["phosphate-rock"] = {}
 data.raw.planet.nauvis.map_gen_settings.autoplace_settings.entity.settings["phosphate-rock"] = {}
 
-data:extend {{
+data:extend{{
     type = "autoplace-control",
     category = "resource",
     name = "phosphate-rock",
     richness = true,
-    order = "r-pho"
+    order = "r-pho",
 }}
 
 -- data:extend{{
@@ -15,19 +15,19 @@ data:extend {{
 --     name = "phosphate-rock"
 -- }}
 
-data:extend {
+data:extend{
     {
         type = "noise-expression",
         name = "py_phosphate_rock_starting_area",
         -- 0% chance of spawning in starting area (tier == 0)
         -- Using this is equivalent to has_starting_area_placement = false
-        expression = "clamp(var('tier_from_start'), 0, 1)"
+        expression = "clamp(var('tier_from_start'), 0, 1)",
     },
     {
         type = "noise-expression",
         name = "py_phosphate_rock_desired_frequency",
         -- 1 in 48 chunks (each chunk is 64x64 tiles)
-        expression = "1 / (64 * 64^2)"
+        expression = "1 / (64 * 64^2)",
     },
     {
         -- We return the chance of spawning on any given tile here
@@ -36,17 +36,17 @@ data:extend {
         -- Our final chance, likely a very, very small decimal
         expression = [[
             py_phosphate_rock_starting_area * py_phosphate_rock_desired_frequency * var("control:phosphate-rock:frequency")
-        ]]
+        ]],
     },
     {
         -- We return the richness here, which is just the quantity the resource tile yields
         type = "noise-expression",
         name = "py_phosphate_rock_richness",
-        expression = "2^16 * var('distance') * var('control:phosphate-rock:richness')"
-    }
+        expression = "2^16 * var('distance') * var('control:phosphate-rock:richness')",
+    },
 }
 
-data:extend {{
+data:extend{{
     type = "resource",
     name = "phosphate-rock",
     category = "phosphate",
@@ -61,10 +61,10 @@ data:extend {{
         -- mining_particle = "phosphate-rock-particle",
         mining_time = 2,
         results = {
-            {type = "item", name = "phosphate-rock", amount = 1}
+            {type = "item", name = "phosphate-rock", amount = 1},
         },
         fluid_amount = 50,
-        required_fluid = "syngas"
+        required_fluid = "syngas",
     },
     collision_box = {{-4.3, -4.3}, {4.3, 4.3}},
     selection_box = {{-4.5, -4.5}, {4.5, 4.5}},
@@ -76,7 +76,7 @@ data:extend {{
         -- We return the chance of spawning on any given tile here
         probability_expression = "py_phosphate_rock",
         -- We return the richness here, which is just the quantity the resource tile yields
-        richness_expression = "py_phosphate_rock_richness"
+        richness_expression = "py_phosphate_rock_richness",
     },
     stage_counts = {0},
     stages = {
@@ -88,7 +88,7 @@ data:extend {{
             frame_count = 3,
             variation_count = 1,
             shift = util.by_pixel(0, 0),
-            scale = 0.5
-        }
-    }
+            scale = 0.5,
+        },
+    },
 }}

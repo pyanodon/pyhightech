@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "electronics-machines-1",
     icon = "__pyhightechgraphics__/graphics/technology/advanced-electronics-machines-mk01.png",
@@ -14,12 +14,12 @@ TECHNOLOGY {
             {"logistic-science-pack",   1},
             {"chemical-science-pack",   1},
         },
-        time = 30
-    }
+        time = 30,
+    },
 }
 
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "electronics-machines-2",
     icon = "__pyhightechgraphics__/graphics/technology/advanced-electronics-machines-mk02.png",
@@ -36,12 +36,12 @@ TECHNOLOGY {
             {"chemical-science-pack",   1},
             {"production-science-pack", 1},
         },
-        time = 30
-    }
+        time = 30,
+    },
 }
 
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "electronics-machines-3",
     icon = "__pyhightechgraphics__/graphics/technology/advanced-electronics-machines-mk03.png",
@@ -60,11 +60,11 @@ TECHNOLOGY {
             {"production-science-pack", 1},
             {"utility-science-pack",    1},
         },
-        time = 30
-    }
+        time = 30,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "electronics-machines-4",
     icon = "__pyhightechgraphics__/graphics/technology/advanced-electronics-machines-mk04.png",
@@ -96,6 +96,6 @@ TECHNOLOGY {
             {"utility-science-pack",    2},
             {"space-science-pack",      1},
         },
-        time = 1200
-    }
+        time = 1200,
+    },
 }

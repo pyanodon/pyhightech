@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "nitrobenzene",
     categories = {"fbreactor"},
@@ -7,14 +7,14 @@ RECIPE {
     ingredients = {
         {type = "fluid", name = "benzene",       amount = 50},
         {type = "fluid", name = "sulfuric-acid", amount = 100},
-        {type = "fluid", name = "ammonia",       amount = 30}
+        {type = "fluid", name = "ammonia",       amount = 30},
     },
     results = {
-        {type = "fluid", name = "nitrobenzene", amount = 100}
+        {type = "fluid", name = "nitrobenzene", amount = 100},
     },
 }
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "nitrobenzene",
     icon = "__pyhightechgraphics__/graphics/icons/nitrobenzene.png",
@@ -25,5 +25,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-hightech-fluids",
-    order = "b"
+    order = "b",
 }

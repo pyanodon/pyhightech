@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "acetic-acid",
     categories = {"methanol"},
@@ -7,14 +7,14 @@ RECIPE {
     ingredients = {
         {type = "fluid", name = "methanol",       amount = 50},
         {type = "fluid", name = "carbon-dioxide", amount = 80},
-        {type = "item",  name = "chromium",       amount = 1}
+        {type = "item",  name = "chromium",       amount = 1},
     },
     results = {
-        {type = "fluid", name = "acetic-acid", amount = 50}
+        {type = "fluid", name = "acetic-acid", amount = 50},
     },
 }:add_unlock("methanol-processing-1")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "acetic-acid",
     icon = "__pyhightechgraphics__/graphics/icons/acetic-acid.png",
@@ -25,5 +25,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-hightech-fluids",
-    order = "b"
+    order = "b",
 }

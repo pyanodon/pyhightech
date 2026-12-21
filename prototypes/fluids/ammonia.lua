@@ -1,4 +1,4 @@
-FLUID {
+FLUID{
     type = "fluid",
     name = "ammonia",
     icon = "__pyhightechgraphics__/graphics/icons/ammonia.png",
@@ -9,5 +9,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-hightech-fluids",
-    order = "a1"
+    order = "a1",
 }

@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "magnetic-core",
     icon = "__pyfusionenergygraphics__/graphics/technology/magnetic-core.png",
@@ -18,8 +18,8 @@ TECHNOLOGY {
         ingredients = {
             {"automation-science-pack", 1},
             {"logistic-science-pack",   1},
-            {"chemical-science-pack",   1}
+            {"chemical-science-pack",   1},
         },
-        time = 30
-    }
+        time = 30,
+    },
 }

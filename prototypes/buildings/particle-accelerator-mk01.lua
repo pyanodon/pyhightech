@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "particle-accelerator-mk01",
     energy_required = 0.5,
@@ -13,11 +13,11 @@ RECIPE {
         {type = "item", name = "plastic-bar",          amount = 100},
     },
     results = {
-        {type = "item", name = "particle-accelerator-mk01", amount = 1}
-    }
+        {type = "item", name = "particle-accelerator-mk01", amount = 1},
+    },
 }:add_unlock("nucleo")
 
-ITEM {
+ITEM{
     type = "item",
     name = "particle-accelerator-mk01",
     icon = "__pyhightechgraphics__/graphics/icons/particle-accelerator-mk01.png",
@@ -26,10 +26,10 @@ ITEM {
     subgroup = "py-hightech-buildings-mk01",
     order = "c",
     place_result = "particle-accelerator-mk01",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "particle-accelerator-mk01",
     icon = "__pyhightechgraphics__/graphics/icons/particle-accelerator-mk01.png",
@@ -52,7 +52,7 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = 0.06
+            pollution = 0.06,
         },
     },
     energy_usage = "1000MW",
@@ -71,8 +71,8 @@ ENTITY {
                     width = 160,
                     height = 352,
                     animation_speed = 0.5,
-                    shift = util.by_pixel(-81, -16)
-                }
+                    shift = util.by_pixel(-81, -16),
+                },
             },
             {
                 north_position = util.by_pixel(0, 0),
@@ -88,8 +88,8 @@ ENTITY {
                     height = 352,
                     animation_speed = 0.5,
                     shift = util.by_pixel(-81, -16),
-                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0}
-                }
+                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0},
+                },
             },
             {
                 north_position = util.by_pixel(0, 0),
@@ -104,8 +104,8 @@ ENTITY {
                     width = 160,
                     height = 352,
                     animation_speed = 0.5,
-                    shift = util.by_pixel(79, -16)
-                }
+                    shift = util.by_pixel(79, -16),
+                },
             },
             {
                 north_position = util.by_pixel(0, 0),
@@ -121,8 +121,8 @@ ENTITY {
                     height = 352,
                     animation_speed = 0.5,
                     shift = util.by_pixel(79, -16),
-                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0}
-                }
+                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0},
+                },
             },
         },
         animation = {
@@ -132,7 +132,7 @@ ENTITY {
                     width = 384,
                     height = 415,
                     frame_count = 1,
-                    shift = util.by_pixel(-1, -16)
+                    shift = util.by_pixel(-1, -16),
                 },
                 {
                     filename = "__pyhightechgraphics__/graphics/entity/particle-accelerator/off-mask.png",
@@ -140,7 +140,7 @@ ENTITY {
                     height = 415,
                     frame_count = 1,
                     shift = util.by_pixel(-1, -16),
-                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0}
+                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0},
                 },
                 {
                     filename = "__pyhightechgraphics__/graphics/entity/particle-accelerator/shadow.png",
@@ -148,9 +148,9 @@ ENTITY {
                     height = 366,
                     frame_count = 1,
                     draw_as_shadow = true,
-                    shift = util.by_pixel(17, 16)
-                }
-            }
+                    shift = util.by_pixel(17, 16),
+                },
+            },
         },
     },
     fluid_boxes_off_when_no_fluid_recipe = true,
@@ -161,40 +161,40 @@ ENTITY {
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "input", position = {3.5, 5.5}, direction = defines.direction.south}}
+            pipe_connections = {{flow_direction = "input", position = {3.5, 5.5}, direction = defines.direction.south}},
         },
         {
             production_type = "input",
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "input", position = {0.5, 5.5}, direction = defines.direction.south}}
+            pipe_connections = {{flow_direction = "input", position = {0.5, 5.5}, direction = defines.direction.south}},
         },
         {
             production_type = "input",
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "input", position = {-3.5, 5.5}, direction = defines.direction.south}}
+            pipe_connections = {{flow_direction = "input", position = {-3.5, 5.5}, direction = defines.direction.south}},
         },
         {
             production_type = "output",
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "output", position = {2.5, -5.5}, direction = defines.direction.north}}
+            pipe_connections = {{flow_direction = "output", position = {2.5, -5.5}, direction = defines.direction.north}},
         },
         {
             production_type = "output",
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "output", position = {-2.5, -5.5}, direction = defines.direction.north}}
+            pipe_connections = {{flow_direction = "output", position = {-2.5, -5.5}, direction = defines.direction.north}},
         },
     },
     impact_category = "metal-large",
     working_sound = {
         sound = {filename = "__pyhightechgraphics__/sounds/particle-accelerator.ogg", volume = 1.5},
         idle_sound = {filename = "__pyhightechgraphics__/sounds/particle-accelerator.ogg", volume = 0.3},
-    }
+    },
 }

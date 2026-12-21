@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "zinc-nanocompound",
     categories = {"nmf"},
@@ -11,9 +11,9 @@ RECIPE {
     results = {
         {type = "fluid", name = "zinc-nanocompound", amount = 50},
     },
-}:add_unlock("quantum-processor"):add_ingredient {type = "item", name = "sodium-hydroxide", amount = 5}
+}:add_unlock("quantum-processor"):add_ingredient{type = "item", name = "sodium-hydroxide", amount = 5}
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "zinc-nanocompound",
     icon = "__pyhightechgraphics__/graphics/icons/zinc-nanocompound.png",
@@ -24,5 +24,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-hightech-fluids",
-    order = "a"
+    order = "a",
 }

@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "msa",
     categories = {"chemistry"},
@@ -10,12 +10,12 @@ RECIPE {
         {type = "fluid", name = "industrial-solvent", amount = 100},
     },
     results = {
-        {type = "fluid", name = "msa", amount = 100}
+        {type = "fluid", name = "msa", amount = 100},
     },
     main_product = "msa",
 }:add_unlock("integrated-circuits-2")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "msa",
     icon = "__pyhightechgraphics__/graphics/icons/msa.png",
@@ -26,5 +26,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-hightech-fluids",
-    order = "c"
+    order = "c",
 }

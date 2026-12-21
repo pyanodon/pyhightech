@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "pa-sulfur",
     categories = {"pa"},
@@ -16,14 +16,14 @@ RECIPE {
     icons =
     {
         {icon = "__pyhightechgraphics__/graphics/icons/pa/pa-over.png", icon_size = 32, scale = 2},
-        {icon = "__base__/graphics/icons/sulfur.png",                   scale = 0.5,    icon_size = 64}
+        {icon = "__base__/graphics/icons/sulfur.png",                   scale = 0.5,    icon_size = 64},
     },
     icon_size = 32,
     subgroup = "py-hightech-recipes",
-    order = "f"
+    order = "f",
 }:add_unlock("nucleo")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "pa-aromatics",
     categories = {"pa"},
@@ -41,14 +41,14 @@ RECIPE {
     icons =
     {
         {icon = "__pyhightechgraphics__/graphics/icons/pa/pa-over.png",      icon_size = 32},
-        {icon = "__pycoalprocessinggraphics__/graphics/icons/aromatics.png", scale = 0.25,  icon_size = 64}
+        {icon = "__pycoalprocessinggraphics__/graphics/icons/aromatics.png", scale = 0.25,  icon_size = 64},
     },
     icon_size = 32,
     subgroup = "py-hightech-recipes",
-    order = "f"
+    order = "f",
 }:add_unlock("nucleo")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "pa-benzene",
     categories = {"pa"},
@@ -66,14 +66,14 @@ RECIPE {
     icons =
     {
         {icon = "__pyhightechgraphics__/graphics/icons/pa/pa-over.png", icon_size = 32},
-        {icon = "__pyhightechgraphics__/graphics/icons/benzene.png",    icon_size = 32, scale = 0.5}
+        {icon = "__pyhightechgraphics__/graphics/icons/benzene.png",    icon_size = 32, scale = 0.5},
     },
     icon_size = 32,
     subgroup = "py-hightech-recipes",
-    order = "f"
+    order = "f",
 }:add_unlock("nucleo")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "pa-propene",
     categories = {"pa"},
@@ -91,14 +91,14 @@ RECIPE {
     icons =
     {
         {icon = "__pyhightechgraphics__/graphics/icons/pa/pa-over.png", icon_size = 32},
-        {icon = "__pyhightechgraphics__/graphics/icons/propene.png",    scale = 0.25,  icon_size = 64}
+        {icon = "__pyhightechgraphics__/graphics/icons/propene.png",    scale = 0.25,  icon_size = 64},
     },
     icon_size = 32,
     subgroup = "py-hightech-recipes",
-    order = "f"
+    order = "f",
 }:add_unlock("nucleo")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "pa-silicon",
     categories = {"pa"},
@@ -116,14 +116,14 @@ RECIPE {
     icons =
     {
         {icon = "__pyhightechgraphics__/graphics/icons/pa/pa-over.png", icon_size = 32},
-        {icon = "__pyhightechgraphics__/graphics/icons/silicon.png",    scale = 0.5,   icon_size = 32}
+        {icon = "__pyhightechgraphics__/graphics/icons/silicon.png",    scale = 0.5,   icon_size = 32},
     },
     icon_size = 32,
     subgroup = "py-hightech-recipes",
-    order = "f"
+    order = "f",
 }:add_unlock("nucleo")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "pa-coal",
     categories = {"pa"},
@@ -141,14 +141,14 @@ RECIPE {
     icons =
     {
         {icon = "__pyhightechgraphics__/graphics/icons/pa/pa-over.png", icon_size = 32},
-        {icon = "__base__/graphics/icons/coal.png",                     icon_size = 64, scale = 0.25}
+        {icon = "__base__/graphics/icons/coal.png",                     icon_size = 64, scale = 0.25},
     },
     icon_size = 32,
     subgroup = "py-hightech-recipes",
-    order = "f"
+    order = "f",
 }:add_unlock("nucleo")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "pa-niobium",
     categories = {"pa"},
@@ -166,14 +166,14 @@ RECIPE {
     icons =
     {
         {icon = "__pyhightechgraphics__/graphics/icons/pa/pa-over.png",          icon_size = 32},
-        {icon = "__pycoalprocessinggraphics__/graphics/icons/niobium-plate.png", icon_size = 32, scale = 0.5}
+        {icon = "__pycoalprocessinggraphics__/graphics/icons/niobium-plate.png", icon_size = 32, scale = 0.5},
     },
     icon_size = 32,
     subgroup = "py-hightech-recipes",
-    order = "f"
+    order = "f",
 }:add_unlock("nucleo")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "pa-chromium",
     categories = {"pa"},
@@ -191,14 +191,14 @@ RECIPE {
     icons =
     {
         {icon = "__pyhightechgraphics__/graphics/icons/pa/pa-over.png",     icon_size = 32},
-        {icon = "__pycoalprocessinggraphics__/graphics/icons/chromium.png", icon_size = 32, scale = 0.5}
+        {icon = "__pycoalprocessinggraphics__/graphics/icons/chromium.png", icon_size = 32, scale = 0.5},
     },
     icon_size = 32,
     subgroup = "py-hightech-recipes",
-    order = "f"
+    order = "f",
 }:add_unlock("nucleo")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "pa-molybdenum",
     categories = {"pa"},
@@ -216,14 +216,14 @@ RECIPE {
     icons =
     {
         {icon = "__pyhightechgraphics__/graphics/icons/pa/pa-over.png",           icon_size = 32},
-        {icon = "__pyfusionenergygraphics__/graphics/icons/molybdenum-plate.png", icon_size = 32, scale = 0.5}
+        {icon = "__pyfusionenergygraphics__/graphics/icons/molybdenum-plate.png", icon_size = 32, scale = 0.5},
     },
     icon_size = 32,
     subgroup = "py-hightech-recipes",
-    order = "f"
+    order = "f",
 }:add_unlock("nucleo")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "pa-vanadium",
     categories = {"pa"},
@@ -241,14 +241,14 @@ RECIPE {
     icons =
     {
         {icon = "__pyhightechgraphics__/graphics/icons/pa/pa-over.png",         icon_size = 32},
-        {icon = "__pyfusionenergygraphics__/graphics/icons/vanadium-oxide.png", icon_size = 32, scale = 0.5}
+        {icon = "__pyfusionenergygraphics__/graphics/icons/vanadium-oxide.png", icon_size = 32, scale = 0.5},
     },
     icon_size = 32,
     subgroup = "py-hightech-recipes",
-    order = "f"
+    order = "f",
 }:add_unlock("nucleo-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "pa-uranium",
     categories = {"pa"},
@@ -266,14 +266,14 @@ RECIPE {
     icons =
     {
         {icon = "__pyhightechgraphics__/graphics/icons/pa/pa-over.png", icon_size = 32},
-        {icon = "__base__/graphics/icons/uranium-ore.png",              icon_size = 64, scale = 0.25}
+        {icon = "__base__/graphics/icons/uranium-ore.png",              icon_size = 64, scale = 0.25},
     },
     icon_size = 32,
     subgroup = "py-hightech-recipes",
-    order = "f"
+    order = "f",
 }:add_unlock("nucleo-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "pa-uranium-235",
     categories = {"pa"},
@@ -291,14 +291,14 @@ RECIPE {
     icons =
     {
         {icon = "__pyhightechgraphics__/graphics/icons/pa/pa-over.png", icon_size = 32},
-        {icon = "__base__/graphics/icons/uranium-235.png",         icon_size = 64, scale = 0.5}
+        {icon = "__base__/graphics/icons/uranium-235.png",              icon_size = 64, scale = 0.5},
     },
     icon_size = 32,
     subgroup = "py-hightech-recipes",
-    order = "f"
+    order = "f",
 }:add_unlock("nucleo-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "pa-diamond",
     categories = {"pa"},
@@ -316,14 +316,14 @@ RECIPE {
     icons =
     {
         {icon = "__pyhightechgraphics__/graphics/icons/pa/pa-over.png",  icon_size = 32},
-        {icon = "__pyfusionenergygraphics__/graphics/icons/diamond.png", icon_size = 32, scale = 0.5}
+        {icon = "__pyfusionenergygraphics__/graphics/icons/diamond.png", icon_size = 32, scale = 0.5},
     },
     icon_size = 32,
     subgroup = "py-hightech-recipes",
-    order = "f"
+    order = "f",
 }:add_unlock("nucleo-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "pa-proton",
     categories = {"pa"},
@@ -339,9 +339,9 @@ RECIPE {
     icons =
     {
         {icon = "__pyhightechgraphics__/graphics/icons/pa/pa-over.png", icon_size = 32},
-        {icon = "__pyfusionenergygraphics__/graphics/icons/proton.png", icon_size = 32, scale = 0.5}
+        {icon = "__pyfusionenergygraphics__/graphics/icons/proton.png", icon_size = 32, scale = 0.5},
     },
     icon_size = 32,
     subgroup = "py-hightech-recipes",
-    order = "f"
+    order = "f",
 }:add_unlock("nucleo-mk03")

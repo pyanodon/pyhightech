@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "rare-earth-mine",
     energy_required = 2,
@@ -9,14 +9,14 @@ RECIPE {
         {type = "item", name = "steel-plate",         amount = 60},
         {type = "item", name = "engine-unit",         amount = 10},
         {type = "item", name = "fast-inserter",       amount = 4},
-        {type = "item", name = "electronic-circuit",  amount = 20}
+        {type = "item", name = "electronic-circuit",  amount = 20},
     },
     results = {
-        {type = "item", name = "rare-earth-mine", amount = 1}
-    }
+        {type = "item", name = "rare-earth-mine", amount = 1},
+    },
 }:add_unlock("rare-earth-tech")
 
-ITEM {
+ITEM{
     type = "item",
     name = "rare-earth-mine",
     icon = "__pyhightechgraphics__/graphics/icons/rare-earth-mine.png",
@@ -25,10 +25,10 @@ ITEM {
     subgroup = "py-hightech-buildings",
     order = "a",
     place_result = "rare-earth-mine",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "mining-drill",
     name = "rare-earth-mine",
     icon = "__pyhightechgraphics__/graphics/icons/rare-earth-mine.png",
@@ -50,7 +50,7 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = 0.06
+            pollution = 0.06,
         },
     },
     energy_usage = "30MW",
@@ -59,7 +59,7 @@ ENTITY {
     radius_visualisation_picture = {
         filename = "__base__/graphics/entity/electric-mining-drill/electric-mining-drill-radius-visualization.png",
         width = 12,
-        height = 12
+        height = 12,
     },
     circuit_connector = circuit_connector_definitions["rare-earth-extractor"],
     circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
@@ -73,7 +73,7 @@ ENTITY {
                     line_length = 21,
                     frame_count = 126,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(-82, 0)
+                    shift = util.by_pixel(-82, 0),
                 },
                 {
                     filename = "__pyhightechgraphics__/graphics/entity/rare-earth-mine/rare-earth-mid.png",
@@ -82,7 +82,7 @@ ENTITY {
                     line_length = 21,
                     frame_count = 126,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(14, 0)
+                    shift = util.by_pixel(14, 0),
                 },
                 {
                     filename = "__pyhightechgraphics__/graphics/entity/rare-earth-mine/rare-earth-right.png",
@@ -91,14 +91,14 @@ ENTITY {
                     height = 261,
                     line_length = 21,
                     frame_count = 126,
-                    shift = util.by_pixel(100, 0)
+                    shift = util.by_pixel(100, 0),
                 },
-            }
+            },
         },
     },
     impact_category = "metal-large",
     working_sound = {
         sound = {filename = "__pyhightechgraphics__/sounds/rare-earth.ogg", volume = 0.9},
         idle_sound = {filename = "__pyhightechgraphics__/sounds/rare-earth.ogg", volume = 0.3},
-    }
+    },
 }

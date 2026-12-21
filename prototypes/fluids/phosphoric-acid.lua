@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "phosphoric-acid",
     categories = {"distilator"},
@@ -17,7 +17,7 @@ RECIPE {
 }
 
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "phosphoric-acid",
     icon = "__pyhightechgraphics__/graphics/icons/phosphoric-acid.png",
@@ -28,5 +28,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-hightech-fluids",
-    order = "c"
+    order = "c",
 }

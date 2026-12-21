@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "clay-pit-mk01",
     energy_required = 0.5,
@@ -8,14 +8,14 @@ RECIPE {
         {type = "item", name = "pipe",                amount = 10},
         {type = "item", name = "iron-plate",          amount = 40},
         {type = "item", name = "steam-engine",        amount = 2},
-        {type = "item", name = "stone-brick",         amount = 20}
+        {type = "item", name = "stone-brick",         amount = 20},
     },
     results = {
-        {type = "item", name = "clay-pit-mk01", amount = 1}
-    }
+        {type = "item", name = "clay-pit-mk01", amount = 1},
+    },
 }:add_unlock("ceramic")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "clay-pit-mk02",
     energy_required = 0.5,
@@ -30,11 +30,11 @@ RECIPE {
         {type = "item", name = "steel-plate",      amount = 50},
     },
     results = {
-        {type = "item", name = "clay-pit-mk02", amount = 1}
-    }
+        {type = "item", name = "clay-pit-mk02", amount = 1},
+    },
 }:add_unlock("electronics-machines-1")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "clay-pit-mk03",
     energy_required = 0.5,
@@ -48,11 +48,11 @@ RECIPE {
         {type = "item", name = "graphene-roll",         amount = 30},
     },
     results = {
-        {type = "item", name = "clay-pit-mk03", amount = 1}
-    }
+        {type = "item", name = "clay-pit-mk03", amount = 1},
+    },
 }:add_unlock("electronics-machines-2")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "clay-pit-mk04",
     energy_required = 0.5,
@@ -67,8 +67,8 @@ RECIPE {
         {type = "item", name = "hyperelastic-material",         amount = 15},
     },
     results = {
-        {type = "item", name = "clay-pit-mk04", amount = 1}
-    }
+        {type = "item", name = "clay-pit-mk04", amount = 1},
+    },
 }:add_unlock("electronics-machines-3")
 
 for i = 1, 4 do
@@ -76,7 +76,7 @@ for i = 1, 4 do
     local icon = "__pyhightechgraphics__/graphics/icons/clay-pit-mk0" .. i .. ".png"
     local icon_size = 64
 
-    ITEM {
+    ITEM{
         type = "item",
         name = name,
         icon = icon,
@@ -85,10 +85,10 @@ for i = 1, 4 do
         subgroup = "py-hightech-buildings-mk0" .. i,
         order = "a",
         place_result = name,
-        stack_size = 10
+        stack_size = 10,
     }
 
-    ENTITY {
+    ENTITY{
         type = "assembling-machine",
         name = name,
         icon = icon,
@@ -111,7 +111,7 @@ for i = 1, 4 do
             type = "electric",
             usage_priority = "secondary-input",
             emissions_per_minute = {
-                pollution = 2 * i
+                pollution = 2 * i,
             },
         },
         energy_usage = (100 * 2 ^ i) .. "kW",
@@ -126,7 +126,7 @@ for i = 1, 4 do
                         line_length = 10,
                         frame_count = 80,
                         animation_speed = 0.3,
-                        shift = util.by_pixel(-56, 0)
+                        shift = util.by_pixel(-56, 0),
                     },
                     {
                         filename = "__pyhightechgraphics__/graphics/entity/clay-pit/clay-left-mask.png",
@@ -136,7 +136,7 @@ for i = 1, 4 do
                         frame_count = 80,
                         animation_speed = 0.3,
                         shift = util.by_pixel(-56, 0),
-                        tint = py.tints[i]
+                        tint = py.tints[i],
                     },
                     {
                         filename = "__pyhightechgraphics__/graphics/entity/clay-pit/clay-right.png",
@@ -145,7 +145,7 @@ for i = 1, 4 do
                         line_length = 10,
                         frame_count = 80,
                         animation_speed = 0.3,
-                        shift = util.by_pixel(56, 0)
+                        shift = util.by_pixel(56, 0),
                     },
                     {
                         filename = "__pyhightechgraphics__/graphics/entity/clay-pit/clay-right-mask.png",
@@ -155,9 +155,9 @@ for i = 1, 4 do
                         frame_count = 80,
                         animation_speed = 0.3,
                         shift = util.by_pixel(56, 0),
-                        tint = py.tints[i]
-                    }
-                }
+                        tint = py.tints[i],
+                    },
+                },
             },
         },
         fluid_boxes_off_when_no_fluid_recipe = false,
@@ -172,14 +172,14 @@ for i = 1, 4 do
                     {position = {-3.0, 0.0}, direction = defines.direction.west},
                     {position = {3.0, 0.0},  direction = defines.direction.east},
                     {position = {0.0, -3.0}, direction = defines.direction.north},
-                    {position = {0.0, 3.0},  direction = defines.direction.south}
-                }
+                    {position = {0.0, 3.0},  direction = defines.direction.south},
+                },
             },
         },
         impact_category = "metal-large",
         working_sound = {
             sound = {filename = "__pyhightechgraphics__/sounds/clay-pit.ogg", volume = 1.5},
             idle_sound = {filename = "__pyhightechgraphics__/sounds/clay-pit.ogg", volume = 0.3},
-        }
+        },
     }
 end

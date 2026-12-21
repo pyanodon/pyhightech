@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "auog-paddock",
     energy_required = 0.5,
@@ -6,14 +6,14 @@ RECIPE {
     ingredients = {
         {type = "item", name = "stone",      amount = 100},
         {type = "item", name = "soil",       amount = 300},
-        {type = "item", name = "iron-plate", amount = 80}
+        {type = "item", name = "iron-plate", amount = 80},
     },
     results = {
-        {type = "item", name = "auog-paddock", amount = 1}
-    }
+        {type = "item", name = "auog-paddock", amount = 1},
+    },
 }:add_unlock("auog")
 
-ITEM {
+ITEM{
     type = "item",
     name = "auog-paddock",
     icon = "__pyhightechgraphics__/graphics/icons/auog-paddock.png",
@@ -22,10 +22,10 @@ ITEM {
     subgroup = "py-hightech-buildings",
     order = "c",
     place_result = "auog-paddock",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "auog-paddock",
     icon = "__pyhightechgraphics__/graphics/icons/auog-paddock.png",
@@ -46,7 +46,7 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = -35
+            pollution = -35,
         },
     },
     energy_usage = "50kW",
@@ -60,7 +60,7 @@ ENTITY {
                     line_length = 16,
                     frame_count = 128,
                     animation_speed = 0.3,
-                    shift = util.by_pixel(-64, 0)
+                    shift = util.by_pixel(-64, 0),
                 },
                 {
                     filename = "__pyhightechgraphics__/graphics/entity/auog-paddock/right.png",
@@ -69,14 +69,14 @@ ENTITY {
                     line_length = 16,
                     frame_count = 128,
                     animation_speed = 0.3,
-                    shift = util.by_pixel(64, 0)
-                }
-            }
+                    shift = util.by_pixel(64, 0),
+                },
+            },
         },
     },
     impact_category = "metal-large",
     working_sound = {
         sound = {filename = "__pyhightechgraphics__/sounds/auog-paddock.ogg", volume = 1.5},
         idle_sound = {filename = "__pyhightechgraphics__/sounds/auog-paddock.ogg", volume = 0.3},
-    }
+    },
 }

@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "etching",
     categories = {"chemistry"},
@@ -11,11 +11,11 @@ RECIPE {
         {type = "item",  name = "mukmoux-fat",       amount = 10},
     },
     results = {
-        {type = "fluid", name = "etching", amount = 150}
+        {type = "fluid", name = "etching", amount = 150},
     },
 }:add_unlock("semiconductor-doping")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "etching",
     icon = "__pyhightechgraphics__/graphics/icons/etching.png",
@@ -26,5 +26,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-hightech-fluids",
-    order = "c"
+    order = "c",
 }

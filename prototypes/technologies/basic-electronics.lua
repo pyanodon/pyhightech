@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "basic-electronics",
     icon = "__pyhightechgraphics__/graphics/technology/basic-electronics.png",
@@ -10,8 +10,8 @@ TECHNOLOGY {
         count = 55,
         ingredients = {
             {"automation-science-pack", 1},
-            {"logistic-science-pack",   1}
+            {"logistic-science-pack",   1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
